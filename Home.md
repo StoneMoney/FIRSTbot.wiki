@@ -1,4 +1,6 @@
 ![](http://www.stonemoney.xyz/images/FIRSTbot%20splash.png)
+
+
 Welcome to the FIRSTbot wiki!
 
 
