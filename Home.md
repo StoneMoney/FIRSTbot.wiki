@@ -8,3 +8,4 @@ All commands for the bot are run by typing a message in a discord text channel t
 
 
 [Add this bot to your discord server](https://discordapp.com/oauth2/authorize?client_id=176865551262416896&scope=bot&permissions=0)
+
