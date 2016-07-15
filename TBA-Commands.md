@@ -1,5 +1,5 @@
 # Commands must be written in all caps
-
+This page applies to FIRSTbot for discord & twitch
 #### Team Name - 
 
 
