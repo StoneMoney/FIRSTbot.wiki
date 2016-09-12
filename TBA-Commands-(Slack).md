@@ -37,15 +37,25 @@ Gets the location of a team
 
 ex) I: TEAM 2056 O: Stoney Creek, Ontario, Canada
 
-#### Match scores - 
+#### Team Location - 
 
 
-Gets the score of a match
+Gets the location of a team
 
-`MATCH [YEAR] [EVENT ID] [QUALS|QUARTERS|SEMIS|FINALS] [MATCH NO.] [ROUND NO.(FOR QUARTERS/SEMIS)]`
+`LOCATE [TEAM NUMBER]`
 
 
-ex) I: MATCH 2016 CMP FINALS 1 O: Scores: Red Alliance 205 | Blue Alliance: 197
+ex) I: TEAM 2056 O: Stoney Creek, Ontario, Canada
+
+#### Team profile - 
+
+
+Gets the team name, team location, and rookie year all in 1 command
+
+`PROFILE [TEAM NUMBER]`
+
+
+ex) I: PROFILE 3015 O: Team nickname: Ranger Robotics | Location: Spencerport, New York, USA | Rookie Year: 2009
 
 #### Match videos - 
 
