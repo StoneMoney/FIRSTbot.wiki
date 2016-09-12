@@ -40,6 +40,16 @@ Gets the location of a team
 
 ex) I: TBA TEAM 2056 O: Stoney Creek, Ontario, Canada
 
+#### Team profile (NEW!) - 
+
+
+Gets the team name, team location, and rookie year all in 1 command
+
+`PROFILE [TEAM NUMBER]`
+
+
+ex) I: PROFILE 3015 O: Team nickname: Ranger Robotics | Location: Spencerport, New York, USA | Rookie Year: 2009
+
 #### Match scores - 
 
 
