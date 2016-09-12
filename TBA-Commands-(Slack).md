@@ -1,5 +1,7 @@
 This applies to the slack version of the bot.
 
+#### Team name - 
+
 Gets the name of a team
 
 `TEAM [TEAM NUMBER]`
