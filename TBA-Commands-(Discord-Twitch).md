@@ -69,3 +69,19 @@ Gets the video of a match (if available!)
 
 
 ex) I: TBA VIDEO 2016 CMP FINALS 1 O: Video: http://youtu.be/LWe1hFGM0Oc
+
+
+#### Event information - 
+
+
+Gets information about a specific event
+
+`TBA EVENT [YEAR] [EVENT ID]`
+
+ex) I: TBA EVENT 2016 ONTO 
+
+O: This was an offical FIRST competition that happened on week 2 (started 2016-03-09)
+Event type: Regional
+Name: Greater Toronto East Regional 
+Location: Oshawa, ON, Canada
+View on TBA http://www.thebluealliance.com/event/2016onto
