@@ -81,7 +81,15 @@ Gets information about a specific event
 ex) I: TBA EVENT 2016 ONTO 
 
 O: This was an offical FIRST competition that happened on week 2 (started 2016-03-09)
+
+
 Event type: Regional
+
+
 Name: Greater Toronto East Regional 
+
+
 Location: Oshawa, ON, Canada
+
+
 View on TBA http://www.thebluealliance.com/event/2016onto
